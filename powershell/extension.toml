@@ -1,0 +1,30 @@
+id = "powershell"
+name = "PowerShell"
+version = "0.4.1"
+schema_version = 1
+description = "PowerShell support"
+repository = "https://github.com/wingyplus/zed-powershell"
+authors = ["Thanabodee Charoenpiriyakij <wingyminus@gmail.com>"]
+themes = []
+icon_themes = []
+languages = ["languages/powershell"]
+capabilities = []
+
+[lib]
+kind = "Rust"
+version = "0.7.0"
+
+[grammars.powershell]
+repository = "https://github.com/airbus-cert/tree-sitter-powershell"
+rev = "b3fe65637fca35e426dc8c889d86c8724aaa73d5"
+
+[language_servers.powershell-es]
+languages = ["PowerShell"]
+
+[language_servers.powershell-es.language_ids]
+
+[context_servers]
+
+[agent_servers]
+
+[slash_commands]

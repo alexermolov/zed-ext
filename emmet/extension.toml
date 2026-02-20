@@ -1,0 +1,46 @@
+id = "emmet"
+name = "Emmet"
+version = "0.0.9"
+schema_version = 1
+description = "Emmet support"
+repository = "https://github.com/zed-extensions/emmet"
+authors = ["Piotr Osiewicz <piotr@zed.dev>"]
+themes = []
+icon_themes = []
+languages = []
+capabilities = []
+
+[lib]
+kind = "Rust"
+version = "0.7.0"
+
+[grammars]
+
+[language_servers.emmet-language-server]
+language = "HTML"
+languages = ["HTML", "PHP", "Blade", "ERB", "HTML+ERB", "HTML/ERB", "JavaScript", "TSX", "CSS", "SCSS", "LESS", "HEEX", "Elixir", "Vue.js", "Nunjucks", "Django", "Angular"]
+
+[language_servers.emmet-language-server.language_ids]
+SCSS = "scss"
+Blade = "blade"
+"HTML+ERB" = "eruby"
+HTML = "html"
+PHP = "php"
+ERB = "eruby"
+TSX = "typescriptreact"
+CSS = "css"
+LESS = "less"
+Nunjucks = "html"
+Django = "html"
+"HTML/ERB" = "eruby"
+JavaScript = "javascriptreact"
+HEEX = "heex"
+"Vue.js" = "vue"
+Elixir = "heex"
+Angular = "angular"
+
+[context_servers]
+
+[agent_servers]
+
+[slash_commands]
